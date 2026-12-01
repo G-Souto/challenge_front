@@ -1,36 +1,69 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚗 CarDoctor — Challenge FIAP (Sprint de Front-end)
 
-## Getting Started
+Primeira versão do front-end do **CarDoctor**, desenvolvida para o **Challenge FIAP 2024**: uma plataforma que ajuda motoristas a entender a "saúde" do carro e a fazer um **pré-diagnóstico** antes de ir à oficina, com um **assistente virtual (IBM Watson)** integrado.
 
-First, run the development server:
+> 🔗 A versão evoluída do projeto, com API, autenticação e deploy, está em **[G-Souto/CarDoctor](https://github.com/G-Souto/CarDoctor)** — [car-doctor-xi.vercel.app](https://car-doctor-xi.vercel.app/)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+---
+
+## ✨ Funcionalidades
+
+- 🏠 **Home** com apresentação do serviço
+- 🤖 **Chatbot IBM Watson Assistant** carregado na página para o autodiagnóstico
+- 🚘 **Meus veículos**: CRUD no front (cadastrar, editar e remover modelo, ano, placa, quilometragem e tipo)
+- 📝 **Cadastro** e 🔐 **Login** de usuário
+- 👥 **Sobre** com a equipe do projeto
+
+---
+
+## 🛠️ Tecnologias
+
+- **Next.js 14** (App Router)
+- **React 18** com Hooks (`useState`, `useEffect`)
+- **TypeScript** (incluindo tipagem do `window` para o Watson)
+- **CSS** por página + **Tailwind CSS**
+- **IBM Watson Assistant** (web chat)
+
+---
+
+## 📁 Estrutura
+
+```text
+src/
+├── app/
+│   ├── page.tsx        # Home + script do Watson Assistant
+│   ├── veiculos/       # CRUD de veículos
+│   ├── cadastro/
+│   ├── login/
+│   ├── sobre/
+│   ├── estilos/        # CSS de cada página
+│   └── types.ts        # Tipagem do watsonAssistantChatOptions
+└── components/header.tsx
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## ▶️ Como rodar
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+git clone https://github.com/G-Souto/challenge_front.git
+cd challenge_front
+npm install
+npm run dev
+```
 
-## Learn More
+Acesse **http://localhost:3000**.
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📚 O que aprendi
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Integrar um **script de terceiros** (Watson) em um componente React, com limpeza no `useEffect`
+- Controlar formulário e lista com estado local (criação e edição no mesmo form)
+- Estender tipos globais do navegador com TypeScript
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 👨‍💻 Autor
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Gustavo Souto de Melo** — [LinkedIn](https://www.linkedin.com/in/gustavo-souto-melo) · [GitHub](https://github.com/G-Souto)
